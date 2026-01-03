@@ -4,11 +4,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Programmer
 ----------
 
-I'm a first-year student passionate about computers and programming. I'm currently learning C++ basics like vectors, references, and algorithms. Diving into graphics programming with OpenGL to build visual projects, while trying to contribute to open-source and learn many new things! 🚀
+I'm a first-year student passionate about computers and programming. I'm currently learning unity and c# to make very good games for future generations, while trying to contribute to open-source and learn many new things! 🚀
 
 *   🌍  I'm based in India
 *   ✉️  You can contact me at [aryanbhatt2982@gmail.com](mailto:aryanbhatt2982@gmail.com)
-*   🧠  I'm currently learning c++ and opengl
+*   🧠  I'm currently learning C++ and Unity
 *   👥  I'm looking to collaborate on great and meaningful open source organisations and fun projects
 *   💬  I'm better than [gyro](https://github.com/gyroo-nyo)
 <p align="left">
@@ -25,9 +25,3 @@ I'm a first-year student passionate about computers and programming. I'm current
 
 <a href="http://www.github.com/KumaStar"><img src="https://github-readme-stats.vercel.app/api?username=KumaStar&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=facc15&icon_color=22c55e&bg_color=27272a&hide_border=true&show_icons=true" alt="KumaStar's GitHub stats" /></a>
 
-### Support Me
-
-<ul style="list-style-type: none; margin: 0;">
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.ko-fi.com/kumastar"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a></li>
-</ul>
