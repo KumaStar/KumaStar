@@ -46,6 +46,8 @@ const icons = {
   pad: (x, y) => draw(g.rectangle(x + 2, y + 14, 50, 26, fill("#d0bfff"))) +
     draw(g.line(x + 12, y + 27, x + 22, y + 27, o())) + draw(g.line(x + 17, y + 22, x + 17, y + 32, o())) +
     draw(g.circle(x + 38, y + 24, 6, fill(INK, { fillStyle: "solid" }))) + draw(g.circle(x + 44, y + 31, 6, fill(INK, { fillStyle: "solid" }))),
+  mail: (x, y) => draw(g.rectangle(x + 2, y + 10, 50, 32, fill("#ffec99"))) +
+    draw(g.linearPath([[x + 2, y + 10], [x + 27, y + 30], [x + 52, y + 10]], o())),
   heart: (x, y) => draw(g.path(`M${x + 27} ${y + 44} C${x + 4} ${y + 28} ${x + 4} ${y + 8} ${x + 17} ${y + 8} C${x + 23} ${y + 8} ${x + 27} ${y + 14} ${x + 27} ${y + 16} C${x + 27} ${y + 14} ${x + 31} ${y + 8} ${x + 37} ${y + 8} C${x + 50} ${y + 8} ${x + 50} ${y + 28} ${x + 27} ${y + 44} Z`, fill("#ffc9c9"))),
 };
 
@@ -67,11 +69,8 @@ fs.writeFileSync(path.join(out, "banner.svg"), svg(W, 200,
 
 // --- menu rows ---
 const rows = [
-  ["continue", "goat", "CONTINUE", "Parry Goat", "online goat headbutt duel"],
-  ["riverpaw", "fish", "LOAD", "RiverPaw", "pixel roguelite fishing"],
-  ["graphrag", "graph", "LOAD", "Graph-RAG", "notes → concept map → quiz"],
-  ["options", "pad", "OPTIONS", "Unity · Godot · C# · Python · JS", ""],
-  ["status", "heart", "STATUS", "QA @ Super Fusion Games", "open to work"],
+  ["play", "pad", "PLAY", "my games", "kumastar3.itch.io"],
+  ["contact", "mail", "CONTACT", "say hi", "aryanbhatt2982@gmail.com"],
 ];
 rows.forEach(([file, icon, label, title, sub], i) => {
   const cursor = i === 0
